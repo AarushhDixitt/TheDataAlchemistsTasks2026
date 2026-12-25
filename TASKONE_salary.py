@@ -98,8 +98,9 @@ def r_squared(y_actual, y_predicted):
 ##gradient descent - converging on weights
 
 #learning rate and iteration
-learning_rate_MSE = 0.001
-n_iterations_MSE = 2**12
+#try lr = 0.5 and n  = 1
+learning_rate_MSE = 0.01
+n_iterations_MSE = 2**9
 
 
 #tracking progreesss
